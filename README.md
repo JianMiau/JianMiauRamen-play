@@ -5,7 +5,7 @@
 ## 遊玩
 
 開啟 GitHub Pages 網址即可遊玩，免安裝、免登入：
-https://jianmiau.github.io/JianMiauRamen-play/
+https://jianmiau.github.io/JianMiauRamen-play/（短網址 https://is.gd/Lb3WvM）
 
 一人顧店：客人按鈴、拉竹簾收單、拿碗調味、四個煮麵網獨立計時、
 舀湯倒湯、甩麵瀝水、加配料，送到正確座位。小心加麵訂單與同事小蔥。
